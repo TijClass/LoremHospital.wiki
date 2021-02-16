@@ -3,7 +3,7 @@
 Ces règles générales seront présenté sous forme de principes :
 
 * Nul n’est censé ignorer le workflow
-* Une issue sans solution n’est pas une issue
+* Un issue sans solution n’est pas un issue
 * Une action égal à un commit
 * Les commits et milestones sont les clés d’une vie en bonne santé psychologique du développeur
 * Un Dev sans issue est un Rev en attente d’une nouvelle affectation
