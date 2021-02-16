@@ -1,1 +1,0 @@
-Un workflow qui repose sur la méthode SCRUM/Agile dans sa version la plus minimaliste avec l’aide de Github.
