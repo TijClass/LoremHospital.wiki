@@ -3,7 +3,7 @@ Le Rev est responsable de la qualité du code fournis par les Devs ainsi que de 
 
 ### 🚀Tâches Initiales: 
 * Documentation sur les technologies déployées
-* Mettre en point une grille d’évaluation pour évaluer la qualité d'un code donné
+* Mettre au point une grille d’évaluation pour évaluer la qualité d'un code donné
 
 ### 👨🏻‍🔧Tâches Continues:
 * Soumettre tous les pull-requests assignés à la grille d'évaluation mis au point
