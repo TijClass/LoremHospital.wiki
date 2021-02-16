@@ -1,5 +1,5 @@
 ### Introduction:
-Le Rev est responsable de la qualité du code fournis par les Devs ainsi que de son fonctionnement de manière global.
+Le Rev est responsable de la qualité du code fournis par les Devs ainsi que de son fonctionnement de manière globale.
 
 ### 🚀Tâches Initiales: 
 * Documentation sur les technologies déployées
