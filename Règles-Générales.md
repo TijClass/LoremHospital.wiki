@@ -3,12 +3,12 @@
 Ces règles générales seront présenté sous forme de principes :
 
 * Nul n’est censé ignorer le workflow
+* Ne jamais prendre les décisions seul
 * Un issue sans solution n’est pas un issue
 * Une action égal à un commit
 * Les commits et milestones sont les clés d’une vie en bonne santé psychologique du développeur
 * Un Dev sans issue est un Rev en attente d’une nouvelle affectation
 * Un Dev ne touche pas à la branche master
-* Les interactions humaines ne sont pas encouragé
 * Les parole s’en vont, les écris restes
 * Pour créer des machines il faut penser comme une machine
 * Aucune hiérarchie n’existe entre le Scrum, le Dev ou le Rev
